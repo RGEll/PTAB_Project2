@@ -1,1 +1,15 @@
 .env
+
+# Python/venv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS cruft
+.DS_Store
+
+# Secrets
+.env
+
+# Outputs (optional)
+results.csv
